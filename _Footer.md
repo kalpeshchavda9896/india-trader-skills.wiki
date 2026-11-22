@@ -1,0 +1,1 @@
+Planning tools only. Not investment advice. Cannot place orders. Most traders lose money. [Safety and Disclaimer](Safety-and-Disclaimer) · [Repository](https://github.com/kalpeshchavda9896/india-trader-skills)
